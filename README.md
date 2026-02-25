@@ -1,5 +1,13 @@
 # WordPy Solver
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pillow-PIL-blue?logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OOP-Design-orange"/>
+  <img src="https://img.shields.io/badge/Constraint-Solver-purple"/>
+  <img src="https://img.shields.io/badge/Heuristic-Information_Gain-green"/>
+</p>
+
 An autonomous Wordle-style solver that reads game state directly from **PIL Images** using pixel color sampling, then applies constraint-based filtering with an information-gain heuristic to solve the word in as few guesses as possible.
 
 Built across three progressively harder assignments — text feedback, then image feedback, then an optimised solving strategy — and packaged here as a standalone, runnable project.
